@@ -197,7 +197,7 @@ Este workflow ejecuta:
 3. Pruebas del backend
 4. Pruebas del frontend
 5. Build del frontend
-6. Pruebas E2E con Cypress
+6. Pruebas E2E con Cypress .
 
 Tambien fuerza la ejecucion de acciones JavaScript con Node 24 para evitar el warning de deprecacion de Node 20 en GitHub Actions.
 
